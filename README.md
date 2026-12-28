@@ -1,16 +1,36 @@
 # Aegean Notes
 
-A personal blog about living in Greece: island life, culture, food and practical tips. It's a portfolio project; the author and stories are fictional.
+A personal blog about living in Greece: island life, culture, food and practical tips.
 
-**Live demo:** https://dgamketelaars-star.github.io/aegean-notes/
+> **Demo website.** The author, stories and photos are fictional sample content. Built as a UX and front-end portfolio project; nothing you enter is sent or stored.
+
+**[▶ View the live demo](https://dgamketelaars-star.github.io/aegean-notes/)**
+
+<p align="center"><img src="docs/preview.jpg" alt="The blog on desktop and phone, with a featured story about Santorini" width="860"></p>
+
+## The brief
+
+A content-driven site where reading comes first. Visitors should find a story that interests them quickly, read it comfortably on any screen, and be led on to the next one.
+
+## UX decisions
+
+- **Readable by default.** A calm type scale, a comfortable line length and generous spacing, in light and dark mode.
+- **Orientation in long articles.** A table of contents that follows your scroll position and a reading-progress bar show where you are and how much is left.
+- **Several ways in.** A featured story, four topics, related stories under each article and instant search, so every page leads to the next read.
+- **Shareable state.** The search query lives in the URL, so a set of results can be shared or bookmarked.
 
 ## What's in it
 
-- **12 stories in four topics.** All content lives in one typed data file (`src/data/posts.ts`). Listings, topic pages, search, related stories and reading times are all derived from it.
-- **Article pages.** A table of contents that follows your scroll position, a reading-progress bar, sharing through the native share sheet (or copy-link as a fallback), and related stories.
-- **Search.** Instant, accent-insensitive search across titles, excerpts and full text. The query is kept in the URL so results can be shared.
-- **Light and dark mode.** Follows the system setting, remembers your choice, and doesn't flash on load.
-- **Accessible.** Skip link, landmarks, one `h1` per page, labelled forms with inline errors, visible focus, 44 px touch targets and per-page document titles.
+- **12 stories in four topics:** all content in one typed data file; listings, topic pages, search, related stories and reading times are derived from it.
+- **Article pages:** table of contents, reading progress, native share sheet with copy-link fallback.
+- **Search:** instant and accent-insensitive across titles, excerpts and full text.
+- **Light and dark mode:** follows the system, remembers your choice, no flash on load.
+
+## Quality
+
+- **Accessible:** skip link, semantic landmarks, one `h1` per page, visible keyboard focus, AA colour contrast, 44 px touch targets, labelled form fields and support for `prefers-reduced-motion`.
+- **Tested:** key flows are checked in a real browser with Playwright on desktop and mobile widths, including keyboard use and horizontal overflow.
+- **Responsive:** designed mobile-first and checked from 390 px phones to 1440 px desktops.
 
 ## Stack
 
@@ -21,7 +41,7 @@ React 18 · TypeScript · Vite · React Router · Tailwind CSS (+ typography) ·
 ```bash
 npm install
 npm run dev      # http://localhost:8080/aegean-notes/
-npm run build
+npm run build    # production build in dist/
 ```
 
-Every push to `main` builds and deploys to GitHub Pages through `.github/workflows/deploy.yml`. The same code also deploys to Netlify at the site root; `vite.config.ts` picks the base path from the `NETLIFY` environment variable. The workflow copies `index.html` to `404.html`, so deep links work.
+Every push to `main` builds and publishes the site to GitHub Pages through `.github/workflows/deploy.yml`.
