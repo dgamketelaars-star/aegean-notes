@@ -24,4 +24,4 @@ npm run dev      # http://localhost:8080/aegean-notes/
 npm run build
 ```
 
-Every push to `main` builds and deploys to GitHub Pages through `.github/workflows/deploy.yml`. The workflow copies `index.html` to `404.html`, so deep links work.
+Every push to `main` builds and deploys to GitHub Pages through `.github/workflows/deploy.yml`. The same code also deploys to Netlify at the site root; `vite.config.ts` picks the base path from the `NETLIFY` environment variable. The workflow copies `index.html` to `404.html`, so deep links work.
