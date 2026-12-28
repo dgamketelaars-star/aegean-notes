@@ -2,7 +2,7 @@
 
 A personal blog about living in Greece: island life, culture, food and practical tips. It's a portfolio project; the author and stories are fictional.
 
-**Live:** https://dgamketelaars-star.github.io/lifestyleblog/
+**Live demo:** https://dgamketelaars-star.github.io/aegean-notes/
 
 ## What's in it
 
@@ -20,7 +20,7 @@ React 18 · TypeScript · Vite · React Router · Tailwind CSS (+ typography) ·
 
 ```bash
 npm install
-npm run dev      # http://localhost:8080/lifestyleblog/
+npm run dev      # http://localhost:8080/aegean-notes/
 npm run build
 ```
 
